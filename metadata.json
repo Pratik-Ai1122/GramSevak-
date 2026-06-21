@@ -1,0 +1,6 @@
+{
+  "name": "GramSampark",
+  "description": "A comprehensive local residential society and Panchayat management platform featuring community notices, smart complaints, and interactive voting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
